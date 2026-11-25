@@ -182,12 +182,14 @@ Homepage: https://www.kernel.org/
 
 Package: $packagename
 Architecture: $debarch
+Depends: opi4pro-ab-chain
 Description: Linux kernel, version $version
  This package contains the Linux kernel, modules and corresponding other
  files, version: $version.
 
 Package: $dtb_packagename
 Architecture: $debarch
+Depends: opi4pro-ab-chain
 Description: Linux DTB, version $version
  This package contains device blobs from the Linux kernel, version $version
 
