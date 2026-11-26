@@ -763,7 +763,7 @@ static int sunxi_pmic_cc_logic_parse_device_tree(struct sunxi_pmic_cc_logic *por
 			if (IS_ERR_OR_NULL(port->usb_power_psy))
 				return -EPROBE_DEFER;
 			PMIC_INFO("get det_usb_supply\n");
-			np = of_parse_phandle(port->usb_power_psy->of_node, "det_usb_supply", 0);
+			np = of_parse_phandle(port->usb_power_psy->dev.of_node, "det_usb_supply", 0);
 			if (!of_property_read_bool(np, "pmu_usb_typec_used")) {
 				PMIC_ERR("no used type-c device\n");
 				return -ENODEV;

@@ -70,7 +70,7 @@ static const struct thermal_cooling_device_ops psy_tcd_ops = {
 int sunxi_power_register_cooler(struct power_supply *psy)
 {
 	psy->tcd = devm_thermal_of_cooling_device_register(&psy->dev,
-		psy->of_node, (char *)psy->desc->name, psy, &psy_tcd_ops);
+		psy->dev.of_node, (char *)psy->desc->name, psy, &psy_tcd_ops);
 
 	return PTR_ERR_OR_ZERO(psy->tcd);
 }

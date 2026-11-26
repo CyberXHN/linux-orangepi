@@ -410,7 +410,7 @@ static void husb311_init_tcpci_data_late(struct husb311_chip *chip)
 	np = of_parse_phandle(chip->dev->of_node, "det_usb_supply", 0);
 	if (np) {
 		if (of_property_read_u32(np, "pmu_usbad_cur", &pmu_usbad_cur)) {
-			np = of_parse_phandle(chip->usb_psy->of_node, "det_usb_supply", 0);
+			np = of_parse_phandle(chip->usb_psy->dev.of_node, "det_usb_supply", 0);
 			if (np) {
 				if (of_property_read_u32(np, "pmu_usbad_cur", &pmu_usbad_cur))
 					pmu_usbad_cur = 0;

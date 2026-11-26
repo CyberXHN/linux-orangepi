@@ -295,7 +295,7 @@ static int sunxi_usb_power_gpio_det_init_common(struct sunxi_usb_power_supply_da
 
 	memset(&gpio_para, 0, sizeof(gpio_para));
 
-	gpio_para.gpio = of_get_named_gpio(psy->of_node, gpio_name, 0);
+	gpio_para.gpio = of_get_named_gpio(psy->dev.of_node, gpio_name, 0);
 	if (gpio_para.gpio < 0) {
 		PMIC_INFO("%s not detected\n", gpio_name);
 		return 0;
