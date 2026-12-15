@@ -27,5 +27,5 @@ endif
 
 # build video codec to sunxi-ve.
 ifeq ($(or $(CONFIG_AW_VIDEO_KERNEL_ENC), $(CONFIG_AW_VIDEO_KERNEL_DEC)), y)
-include $(src)/codec/Makefile
+include $(kbuild-dir)/codec/Makefile
 endif

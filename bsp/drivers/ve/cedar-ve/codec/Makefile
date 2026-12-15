@@ -3,7 +3,7 @@
 codec_dir = ${src}/codec
 codec_lib_dir = codec/lib
 codec_mem_dir = codec/memory
-codec_abs_dir = $(PWD)/${src}/codec
+codec_abs_dir = $(srctree)/${src}/codec
 EXTRA_CFLAGS += -I$(codec_abs_dir)/lib/include
 # EXTRA_CFLAGS += -I$(codec_abs_dir)/memory/kernelMemory -I$(codec_abs_dir)/memory/ionMemory \
 	#   -I$(codec_abs_dir)/memory/kernelMemory/ion_mem
